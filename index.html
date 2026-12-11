@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rural Teleconsultation Lite</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">Rural<span>Care</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#register">Patient Registration</a>
+      <a href="#consultation">Consultation</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HEALTHCARE, CLOSER TO HOME</p>
+        <h1>Healthcare access for every rural community.</h1>
+        <p>Connect with healthcare professionals, share basic health details, and request a consultation from one simple demo website.</p>
+        <a class="primary-btn" href="#register">Register a patient</a>
+      </div>
+      <div class="hero-card">
+        <div class="pulse">✚</div>
+        <h2>Rural Teleconsultation Lite</h2>
+        <p>Simple • Accessible • Community-focused</p>
+        <div class="status"><span></span> Demo interface</div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <p class="eyebrow">WHAT YOU CAN DO</p>
+      <h2>Basic healthcare support</h2>
+      <div class="cards">
+        <article class="card"><div class="card-icon">👤</div><h3>Patient Registration</h3><p>Enter a patient's basic details for a demonstration record.</p></article>
+        <article class="card"><div class="card-icon">🩺</div><h3>Health Information</h3><p>Record basic symptoms and vital readings for a demo consultation.</p></article>
+        <article class="card"><div class="card-icon">💬</div><h3>Consultation Request</h3><p>Create a request that can be reviewed in this browser demo.</p></article>
+      </div>
+    </section>
+
+    <section class="section form-section" id="register">
+      <div>
+        <p class="eyebrow">GET STARTED</p>
+        <h2>Patient registration</h2>
+        <p class="muted">Use fictional information only. This static demo does not securely store or transmit medical records.</p>
+      </div>
+      <form id="patientForm" class="panel">
+        <label>Patient name<input name="name" required placeholder="Enter patient name"></label>
+        <label>Age<input name="age" type="number" min="1" max="120" required placeholder="Enter age"></label>
+        <label>Village / Location<input name="location" required placeholder="Enter village"></label>
+        <label>Contact number<input name="phone" type="tel" required placeholder="Enter contact number"></label>
+        <button class="primary-btn" type="submit">Register patient</button>
+        <p id="registrationMessage" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="section consultation" id="consultation">
+      <div>
+        <p class="eyebrow">CONSULTATION</p>
+        <h2>Request a consultation</h2>
+        <p class="muted">This demo adds a request to the list below using your browser only.</p>
+      </div>
+      <form id="consultForm" class="panel">
+        <label>Patient name<input name="patient" required placeholder="Registered/demo patient name"></label>
+        <label>Symptoms or reason for visit<textarea name="reason" rows="4" required placeholder="Describe the reason for consultation"></textarea></label>
+        <button class="primary-btn" type="submit">Submit request</button>
+        <p id="consultMessage" class="message" aria-live="polite"></p>
+      </form>
+      <div class="requests">
+        <h3>Demo consultation requests</h3>
+        <ul id="requestList"><li class="empty">No requests submitted yet.</li></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>Rural Teleconsultation Lite · Educational demo project</p><p>Not for emergencies or real patient records.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
